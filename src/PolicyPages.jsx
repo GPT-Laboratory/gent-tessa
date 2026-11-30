@@ -273,46 +273,249 @@ function Privacy() {
   </>;
 }
 
+
 function Terms() {
   return <>
-    <Introduction name="the service" />
+    <p>
+      TESSA is an AI-powered educational artifact for understanding
+      the EU Artificial Intelligence Act (Regulation (EU) 2024/1689),
+      developed by Chalisa Veesommai Sillberg at GPT-Lab,
+      Tampere University, Finland, within the EU co-funded GENT project.
+    </p>
+
+    <p>
+      For the intended public release, the publisher is Tampere
+      University Foundation sr (Tampere University), and the
+      developer is GPT-Lab.
+    </p>
+
     <h2>1. Educational purpose</h2>
-    <p>TESSA supports SMEs, AI practitioners, researchers and other users with general educational information about AI roles, risk classification, governance and obligations under the EU AI Act.</p>
+
+    <p>
+      TESSA supports SMEs, AI practitioners, researchers and other
+      users with general educational information about AI roles,
+      risk classification, governance and obligations under
+      the EU AI Act.
+    </p>
+
     <h2>2. No legal advice or certification</h2>
-    <p>TESSA is not a lawyer, competent authority or official compliance assessment service. Its answers are not legal advice, proof of conformity, regulatory approval or a substitute for independent professional assessment.</p>
+
+    <p>
+      TESSA is not a lawyer, competent authority or official
+      compliance assessment service. Its answers are not legal
+      advice, proof of conformity, regulatory approval or a
+      substitute for independent professional assessment.
+    </p>
+
     <h2>3. Sources and currency</h2>
-    <p>A central knowledge source is the open-access book <em>Navigating Compliance: Strategic Guidance for SMEs under the EU AI Act</em> (knowledge date: 18 March 2026). TESSA also uses an illustrative AI use-case reference file. AI-generated answers can be inaccurate, incomplete or outdated.</p>
-    <p>The approved-update integration is not currently connected to the ChatGPT Plugin. TESSA cannot guarantee live access to the most recent legislation or guidance. Check <a href="https://eur-lex.europa.eu/" target="_blank" rel="noreferrer">EUR-Lex</a> and <a href="https://digital-strategy.ec.europa.eu/" target="_blank" rel="noreferrer">European Commission resources</a> when decisions depend on current legal requirements.</p>
+
+    <p>
+      A central knowledge source is the open-access book{" "}
+      <em>Navigating Compliance: Strategic Guidance for SMEs under the EU AI Act</em>{" "}
+      (knowledge date: 18 March 2026). TESSA also uses an
+      illustrative AI use-case reference file. AI-generated
+      answers can be inaccurate, incomplete or outdated.
+    </p>
+
+    <p>
+      The approved-update integration is not currently connected
+      to the ChatGPT Plugin. TESSA cannot guarantee live access
+      to the most recent legislation or guidance. Check{" "}
+      <a href="https://eur-lex.europa.eu/" target="_blank" rel="noreferrer">
+        EUR-Lex
+      </a>{" "}
+      and{" "}
+      <a href="https://digital-strategy.ec.europa.eu/" target="_blank" rel="noreferrer">
+        European Commission resources
+      </a>{" "}
+      when decisions depend on current legal requirements.
+    </p>
+
     <h2>4. User responsibilities</h2>
-    <p>Use TESSA lawfully, review its answers critically, and do not enter confidential or sensitive personal information unless you have assessed the relevant platform controls and are authorised to share that information. Do not represent TESSA's output as official legal approval.</p>
+
+    <p>
+      Use TESSA lawfully and review its answers critically.
+      Users should not provide unnecessary personal data,
+      special-category personal data, confidential information
+      or commercially sensitive information.
+    </p>
+
+    <p>
+      Where possible, describe AI use cases using anonymised
+      or hypothetical examples.
+    </p>
+
+    <p>
+      Users remain responsible for verifying the applicability
+      and accuracy of TESSA's guidance before relying on it
+      for organisational or regulatory decisions.
+      TESSA's outputs must not be represented as official
+      legal approval or certification.
+    </p>
+
     <h2>5. Availability and third-party platforms</h2>
-    <p>Availability and features may change, and use of ChatGPT is also subject to the applicable platform terms. The Copilot and local versions may have different conditions.</p>
+
+    <p>
+      Availability and features may change, and use of ChatGPT
+      is also subject to the applicable platform terms.
+      The Copilot and local versions may have different conditions.
+    </p>
+
     <h2>6. Research materials and attribution</h2>
-    <p>Copyright and licensing for the book, website, software and other research materials are governed by their respective applicable licences. Publication of these draft terms does not grant rights beyond those licences.</p>
+
+    <p>
+      Copyright and licensing for the book, website, software
+      and other research materials are governed by their
+      respective applicable licences. Publication of these
+      draft terms does not grant rights beyond those licences.
+    </p>
+
     <h2>7. Publisher, liability and governing terms</h2>
-    <p><strong>Proposed responsible publisher:</strong> GPT-Lab, Tampere University, Finland. The contracting legal entity, applicable liability provisions, governing law and approval authority must be confirmed before public publication. No limitation of statutory user rights is intended by this draft.</p>
+
+    <p>
+      <strong>Publisher:</strong> Tampere University Foundation sr
+      (Tampere University), Finland.
+    </p>
+
+    <p>
+      <strong>Developer:</strong> GPT-Lab, Tampere University.
+    </p>
+
+    <p>
+      TESSA is provided as an educational and research-based
+      service supporting the understanding of the EU AI Act.
+      It does not provide legally binding compliance assessments,
+      certification or professional legal advice.
+    </p>
+
+    <p>
+      The applicable liability provisions and governing law
+      will be finalised in consultation with Tampere University
+      before the public release of the ChatGPT Plugin.
+    </p>
+
+    <p>
+      Nothing in these terms is intended to restrict users'
+      mandatory statutory rights.
+    </p>
+
     <h2>8. Questions and revisions</h2>
+
     <Contacts />
-    <p>The publisher may revise these terms to reflect material changes in functionality, legislation or project governance. The final version and its effective date will be published on the website after approval.</p>
+
+    <p>
+      The publisher may revise these terms to reflect material
+      changes in functionality, legislation or project governance.
+      The final version and its effective date will be published
+      on the website after approval.
+    </p>
   </>;
 }
 
+
+
 function Support() {
   return <>
-    <Introduction name="the support service" />
+    <p>
+      TESSA is an AI-powered educational artifact for understanding
+      the EU Artificial Intelligence Act (Regulation (EU) 2024/1689),
+      developed by Chalisa Veesommai Sillberg at GPT-Lab,
+      Tampere University, Finland, within the EU co-funded GENT project.
+    </p>
+
+    <p>
+      For the intended public release, the publisher is Tampere
+      University Foundation sr (Tampere University), and the
+      developer is GPT-Lab.
+    </p>
+
     <h2>Get help</h2>
-    <p>Contact the TESSA team for questions about using TESSA, technical difficulties, unclear AI Act guidance, corrections, improvement proposals, accessibility or research collaboration.</p>
+
+    <p>
+      Contact the TESSA team for questions about using TESSA,
+      technical difficulties, unclear AI Act guidance, corrections,
+      improvement proposals, accessibility or research collaboration.
+    </p>
+
     <Contacts />
+
     <h2>How to report a problem</h2>
-    <p>Please describe the problem, the TESSA version or access method you used, and the expected behaviour. You may include a short example question, but remove personal, confidential or commercially sensitive information before sending it.</p>
+
+    <p>
+      Please describe the problem, the TESSA version or access
+      method you used, and the expected behaviour. You may
+      include a short example question, but remove personal,
+      confidential or commercially sensitive information
+      before sending it.
+    </p>
+
     <h2>Current ChatGPT Plugin status</h2>
-    <p><strong>Version:</strong> 0.1.2 (at the time this draft was prepared).</p>
-    <p><strong>Languages:</strong> English, Finnish and Swedish (support email is available in English and Finnish as indicated above).</p>
-    <p><strong>Approved regulatory-update integration:</strong> Not connected. Do not rely on TESSA for live updates.</p>
+
+    <p>
+      <strong>Version:</strong> 0.1.2
+      (at the time this draft was prepared).
+    </p>
+
+    <p>
+      <strong>Languages:</strong> English, Finnish and Swedish
+      (support email is available in English and Finnish
+      as indicated above).
+    </p>
+
+    <p>
+      <strong>Approved regulatory-update integration:</strong>{" "}
+      Not currently connected to the ChatGPT Plugin.
+      Integration through a Model Context Protocol (MCP)
+      service is under development.
+      Do not rely on the current Plugin for live regulatory updates.
+    </p>
+
     <h2>Privacy enquiries</h2>
-    <p>The institutional privacy contact and formal data controller are not yet confirmed. You may contact the support team for help routing an enquiry, but this does not designate either researcher as the institutional Data Protection Officer.</p>
+
+    <p>
+      Tampere University Foundation sr (Tampere University)
+      is the data controller for TESSA support emails and
+      website visitor data collected on its behalf.
+    </p>
+
+    <p>
+      For questions concerning personal data processing or
+      the exercise of applicable data protection rights
+      under Tampere University's responsibility, please
+      contact the University's Data Protection Officer at{" "}
+      <a href="mailto:dpo@tuni.fi">dpo@tuni.fi</a>.
+    </p>
+
+    <p>
+      For questions concerning the use, functionality or
+      development of TESSA, please contact the TESSA
+      support team listed above.
+    </p>
+
+    <p>
+      For privacy matters concerning the ChatGPT platform,
+      please consult{" "}
+      <a
+        href="https://openai.com/policies/privacy-policy/"
+        target="_blank"
+        rel="noreferrer"
+      >
+        OpenAI's Privacy Policy
+      </a>.
+    </p>
+
+    <p>
+      Further information is available in{" "}
+      <a href="/#/privacy">TESSA's Privacy Policy</a>.
+    </p>
+
     <h2>Important notice</h2>
-    <p>TESSA is an AI-powered educational artifact. It provides information, not legal advice or an official EU AI Act compliance decision.</p>
+
+    <p>
+      TESSA is an AI-powered educational artifact.
+      It provides information, not legal advice or an
+      official EU AI Act compliance decision.
+    </p>
   </>;
 }
 
@@ -323,29 +526,64 @@ const content = {
 };
 
 export function getPolicyRoute() {
-  const route = window.location.hash.replace(/^#\/?/, "").replace(/\/$/, "");
+  const route = window.location.hash
+    .replace(/^#\/?/, "")
+    .replace(/\/$/, "");
+
   return Object.hasOwn(content, route) ? route : null;
 }
 
 export default function PolicyPage({ page }) {
   const { title, Component } = content[page] || content.support;
+
   return <div className="tessa-policy-page">
+
     <header className="tessa-policy-header">
-      <a className="tessa-policy-brand" href="/#top" aria-label="Return to TESSA home">TESSA</a>
+      <a
+        className="tessa-policy-brand"
+        href="/#top"
+        aria-label="Return to TESSA home"
+      >
+        TESSA
+      </a>
       <a href="/#top">Back to website</a>
     </header>
+
     <main className="tessa-policy-main">
-      <p className="tessa-policy-eyebrow">GPT-Lab · Tampere University</p>
+
+      <p className="tessa-policy-eyebrow">
+        GPT-Lab · Tampere University
+      </p>
+
       <h1>{title}</h1>
-      <p className="tessa-policy-meta">Draft prepared 18 November 2026</p>
-      <div className="tessa-policy-warning"><strong>Draft for institutional review — not an approved legal notice.</strong> The legally responsible entity, data controller, privacy office and website hosting arrangements must be confirmed before publication.</div>
-      <div className="tessa-policy-content"><Component /></div>
+
+      <p className="tessa-policy-meta">
+        Revised draft — 30 November 2026
+      </p>
+
+      <div className="tessa-policy-warning">
+        <strong>
+          Draft for institutional review — not a final legal notice.
+        </strong>{" "}
+        Publisher and institutional privacy contact information
+        have been updated following consultation with Tampere
+        University's Data Protection Officer. Remaining technical
+        and legal arrangements are under review.
+      </div>
+
+      <div className="tessa-policy-content">
+        <Component />
+      </div>
+
     </main>
+
     <footer className="tessa-policy-footer">
       <a href="/#/privacy">Privacy Policy</a>
       <a href="/#/terms">Terms of Service</a>
       <a href="/#/support">Support &amp; Contact</a>
       <a href="/#top">TESSA home</a>
     </footer>
+
   </div>;
 }
+
