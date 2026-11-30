@@ -28,30 +28,248 @@ function Introduction({ name }) {
   </p>;
 }
 
+
 function Privacy() {
   return <>
-    <Introduction name="TESSA" />
+    <p>
+      TESSA is an AI-powered educational artifact for understanding
+      the EU Artificial Intelligence Act (Regulation (EU) 2024/1689),
+      developed by Chalisa Veesommai Sillberg at GPT-Lab,
+      Tampere University, Finland, within the EU co-funded GENT project.
+    </p>
+
+    <p>
+      For the intended public release, the publisher is Tampere
+      University Foundation sr (Tampere University), and the
+      developer is GPT-Lab.
+    </p>
+
     <h2>1. Scope of this notice</h2>
-    <p>This draft concerns the use of TESSA through ChatGPT. Other versions, including Copilot and locally installed software, may have different data-processing arrangements and require separate or supplementary notices.</p>
+
+    <p>
+      This Privacy Policy covers the use of TESSA through ChatGPT,
+      the TESSA public website, and support enquiries received
+      by the TESSA team.
+    </p>
+
+    <p>
+      Other versions, including Microsoft Copilot and locally
+      installed software, may have different data-processing
+      arrangements and require separate or supplementary
+      privacy notices.
+    </p>
+
     <h2>2. Information and processing</h2>
-    <p>Under the current implementation, TESSA does not automatically transmit users' questions, conversation histories, email addresses, or feedback to a separate GPT-Lab database. User inputs and generated responses are processed through the ChatGPT platform under the applicable platform arrangements. Do not assume that the ChatGPT platform itself stores no data.</p>
-    <p>When you voluntarily contact the TESSA support team by email, the submitted message and contact details are processed in the recipients' university email systems to handle the enquiry. The arrangements for retention, access, and deletion of support correspondence are subject to institutional confirmation.</p>
-    <p>Website hosting may generate technical logs, and any website analytics or cookies must be assessed separately before this draft is published.</p>
-    <h2>3. Purpose of the service</h2>
-    <p>TESSA generates educational guidance on AI system roles, AI Act risk classification, practical obligations and governance considerations. It is not intended to independently collect personal information for marketing or profiling.</p>
+
+    <h3>2.1. TESSA through ChatGPT</h3>
+
+    <p>
+      Users interact with TESSA through their own ChatGPT accounts.
+      TESSA does not intentionally request personal data for
+      its educational functionality.
+    </p>
+
+    <p>
+      User inputs and generated responses are processed through
+      the ChatGPT platform. To the development team's current
+      knowledge, GPT-Lab does not have access to individual
+      user conversations and does not maintain a separate
+      database of user conversations.
+    </p>
+
+    <p>
+      Users are advised not to provide unnecessary personal,
+      sensitive or confidential information.
+    </p>
+
+    <h3>2.2. Support enquiries</h3>
+
+    <p>
+      When users voluntarily contact the TESSA support team
+      by email, their names, email addresses, message content
+      and other voluntarily provided information are processed
+      through Tampere University's email systems for the
+      purpose of responding to enquiries.
+    </p>
+
+    <p>
+      Tampere University Foundation sr is the data controller
+      for this processing.
+    </p>
+
+    <h3>2.3. Public website</h3>
+
+    <p>
+      The TESSA public website provides information about
+      TESSA and links to its available versions.
+    </p>
+
+    <p>
+      The website hosting provider may process technical
+      visitor data, such as IP addresses and access logs.
+      The types of data processed, use of cookies or analytics,
+      and applicable retention arrangements are currently
+      being verified.
+    </p>
+
+    <p>
+      Tampere University Foundation sr is the data controller
+      for website visitor data collected on its behalf.
+    </p>
+
+    <h2>3. Purpose and legal basis of processing</h2>
+
+    <p>
+      TESSA supports the dissemination of research results
+      and provides educational guidance on AI system roles,
+      AI Act risk classification, practical obligations
+      and governance considerations.
+    </p>
+
+    <p>
+      TESSA is not intended to collect personal information
+      for marketing or individual profiling.
+    </p>
+
+    <p>
+      Answering support enquiries forms part of Tampere
+      University's public task of sharing research results.
+    </p>
+
+    <p>
+      The legal basis for processing personal data in support
+      enquiries is the performance of a task carried out
+      in the public interest under Article 6(1)(e) of the
+      General Data Protection Regulation (GDPR).
+    </p>
+
     <h2>4. External services and integrations</h2>
-    <p>The ChatGPT version relies on the ChatGPT platform. TESSA's n8n approved-regulatory-update integration is not connected to the current Plugin. TESSA must not be described as retrieving live human-approved regulatory updates.</p>
-    <p>For ChatGPT's own processing, see <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noreferrer">OpenAI's Privacy Policy</a> and the terms relevant to your account.</p>
-    <h2>5. Retention, security and rights</h2>
-    <p>TESSA does not currently maintain an independent conversation-history database. The retention and security arrangements of ChatGPT, university support email and website hosting are separate and must be reviewed under their respective applicable policies.</p>
-    <p>Applicable data-protection rights may include access, correction, erasure, restriction and objection. Requests relating to data held directly by the platform should use the platform's privacy channels. Other privacy requests will be directed to the responsible institutional contact once confirmed.</p>
+
+    <p>
+      The ChatGPT version of TESSA relies on the ChatGPT
+      platform.
+    </p>
+
+    <p>
+      TESSA's regulatory-update workflow collects regulatory
+      information for human review and approval. Integration
+      of this workflow with the ChatGPT Plugin through a
+      Model Context Protocol (MCP) service is currently
+      under development.
+    </p>
+
+    <p>
+      The planned integration is intended to retrieve
+      approved regulatory information without transmitting
+      user identifiers, personal data or conversation
+      content. Its data-processing and logging arrangements
+      will be verified before activation.
+    </p>
+
+    <p>
+      The current ChatGPT Plugin does not retrieve live
+      human-approved regulatory updates.
+    </p>
+
+    <p>
+      For ChatGPT's own processing, see{" "}
+      <a
+        href="https://openai.com/policies/privacy-policy/"
+        target="_blank"
+        rel="noreferrer"
+      >
+        OpenAI's Privacy Policy
+      </a>{" "}
+      and the terms relevant to your account.
+    </p>
+
+    <h2>5. Retention, security and data protection rights</h2>
+
+    <p>
+      TESSA does not currently maintain an independent
+      conversation-history database. Personal data processed
+      through ChatGPT are subject to the applicable platform
+      policies and account settings.
+    </p>
+
+    <p>
+      Support correspondence is processed through Tampere
+      University's email systems. Authorized access,
+      retention periods and deletion arrangements will
+      be specified in accordance with the University's
+      applicable procedures.
+    </p>
+
+    <p>
+      Website hosting may involve the processing of
+      technical visitor data. The applicable retention
+      and security arrangements are currently being verified.
+    </p>
+
+    <p>
+      Individuals have applicable rights under the GDPR,
+      including the right of access, rectification, erasure,
+      restriction of processing and objection, subject to
+      the applicable legal conditions.
+    </p>
+
+    <p>
+      For personal data processed under Tampere University's
+      responsibility, individuals may contact the University's
+      Data Protection Officer at{" "}
+      <a href="mailto:dpo@tuni.fi">dpo@tuni.fi</a>.
+    </p>
+
+    <p>
+      Individuals also have the right to lodge a complaint
+      with the competent data protection supervisory authority.
+    </p>
+
+    <p>
+      Requests concerning personal data processed by the
+      ChatGPT platform should be directed through OpenAI's
+      applicable privacy channels.
+    </p>
+
     <h2>6. Contacts and responsibility</h2>
-    <p><strong>Proposed publisher:</strong> GPT-Lab, Tampere University, Finland.</p>
-    <p><strong>Legal data controller and institutional privacy contact:</strong> To be confirmed before publication. Neither TESSA support contact is designated as the university's Data Protection Officer by this notice.</p>
-    <p>For preliminary enquiries, contact:</p>
+
+    <p>
+      <strong>Publisher:</strong> Tampere University
+      Foundation sr (Tampere University), Finland.
+    </p>
+
+    <p>
+      <strong>Developer:</strong> GPT-Lab, Tampere University.
+    </p>
+
+    <p>
+      <strong>Data controller:</strong> Tampere University
+      Foundation sr is the data controller for TESSA support
+      emails and website visitor data collected on its behalf.
+    </p>
+
+    <p>
+      <strong>Data Protection Officer:</strong>{" "}
+      <a href="mailto:dpo@tuni.fi">dpo@tuni.fi</a>
+    </p>
+
+    <p>
+      <strong>TESSA support contacts:</strong>
+    </p>
+
+    <p>
+      For questions concerning the functionality, use or
+      development of TESSA, please contact the TESSA team below.
+    </p>
+
     <Contacts />
+
     <h2>7. Changes</h2>
-    <p>This notice will be reviewed when TESSA's integrations, hosting or other processing arrangements change.</p>
+
+    <p>
+      This notice will be reviewed when TESSA's integrations,
+      hosting or other processing arrangements change.
+    </p>
   </>;
 }
 
