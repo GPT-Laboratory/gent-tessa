@@ -29,9 +29,8 @@ function Privacy() {
     </p>
 
     <p>
-      For the intended public release, the publisher is Tampere
-      University Foundation sr (Tampere University), and the
-      developer is GPT-Lab.
+      The publisher of TESSA is Tampere University Foundation sr
+  (Tampere University), and the developer is GPT-Lab.
     </p>
 
     <h2>1. Scope of this notice</h2>
@@ -561,18 +560,8 @@ export default function PolicyPage({ page }) {
       <h1>{title}</h1>
 
       <p className="tessa-policy-meta">
-        Revised draft — 8 December 2026
+        Last updated — 8 December 2026
       </p>
-
-      <div className="tessa-policy-warning">
-        <strong>
-          Draft for institutional review — not a final legal notice.
-        </strong>{" "}
-        Publisher and institutional privacy contact information
-        have been updated following consultation with Tampere
-        University's Data Protection Officer. Remaining technical
-        and legal arrangements are under review.
-      </div>
 
       <div className="tessa-policy-content">
         <Component />
