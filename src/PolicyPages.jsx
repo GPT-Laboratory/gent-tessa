@@ -24,8 +24,7 @@ function Privacy() {
     <p>
       TESSA is an AI-powered educational artifact for understanding
       the EU Artificial Intelligence Act (Regulation (EU) 2024/1689),
-      developed by Chalisa Veesommai Sillberg at GPT-Lab,
-      Tampere University, Finland, within the EU co-funded GENT project.
+      developed at GPT-Lab, Tampere University, Finland, within the EU co-funded GENT project.
     </p>
 
     <p>
