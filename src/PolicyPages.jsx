@@ -51,65 +51,101 @@ function Privacy() {
 
     <h3>2.1. TESSA through ChatGPT</h3>
 
-    <p>
-      Users interact with TESSA through their own ChatGPT accounts.
-      TESSA does not intentionally request personal data for
-      its educational functionality.
-    </p>
+<p>
+  Users interact with TESSA through their own ChatGPT accounts.
+  TESSA uses bundled instructions and regulatory knowledge
+  resources and does not require users to provide personal
+  data for its educational functionality.
+</p>
 
-    <p>
-      User inputs and generated responses are processed through
-      the ChatGPT platform. To the development team's current
-      knowledge, GPT-Lab does not have access to individual
-      user conversations and does not maintain a separate
-      database of user conversations.
-    </p>
+<p>
+  The initial public release of the TESSA ChatGPT Plugin
+  does not transmit user identifiers or conversation content
+  to GPT-Lab or external services through its own integrations.
+  No external API, n8n workflow or Model Context Protocol
+  (MCP) integration is enabled in this release.
+</p>
 
-    <p>
-      The initial public release uses bundled instructions and regulatory
-      knowledge resources. It does not connect directly to TESSA's
-      external regulatory-update workflow or MCP service.
-    </p>
+<p>
+  User inputs and generated responses are processed through
+  the ChatGPT platform. To the development team's current
+  knowledge, GPT-Lab does not have access to individual user
+  conversations and does not maintain a separate database
+  of user conversations.
+</p>
 
-    <p>
-      Users are advised not to provide unnecessary personal,
-      sensitive or confidential information.
-    </p>
+<p>
+  Users are advised not to provide unnecessary personal,
+  sensitive or confidential information.
+</p>
+
+<p>
+  For information about personal data processing through
+  ChatGPT, please consult{" "}
+  <a href="https://openai.com/policies/privacy-policy/">
+    OpenAI's Privacy Policy
+  </a>{" "}
+  and the terms relevant to your account.
+</p>
+
+
+    
 
     <h3>2.2. Support enquiries</h3>
 
-    <p>
-      When users voluntarily contact the TESSA support team
-      by email, their names, email addresses, message content
-      and other voluntarily provided information are processed
-      through Tampere University's email systems for the
-      purpose of responding to enquiries.
-    </p>
+<p>
+  When users voluntarily contact the TESSA support team
+  by email, their names, email addresses, message content
+  and other voluntarily provided information are processed
+  through Tampere University's email systems for the
+  purpose of responding to enquiries.
+</p>
 
-    <p>
-      Tampere University Foundation sr is the data controller
-      for this processing.
-    </p>
+<p>
+  Tampere University Foundation sr is the data controller
+  for this processing.
+</p>
+
+<p>
+  The designated TESSA support contacts responsible for
+  handling support correspondence are Chalisa Veesommai
+  Sillberg and Kai-Kristian Kemell. Access is subject to
+  Tampere University's applicable access control and
+  information security procedures.
+</p>
 
     <h3>2.3. Public website</h3>
 
-    <p>
-      The TESSA public website provides information about
-      TESSA and links to its available versions.
-    </p>
+<p>
+  The TESSA public website provides information about
+  TESSA and links to its available versions.
+  The website is hosted using GitHub Pages.
+</p>
 
-    <p>
-      The website hosting provider may process technical
-      visitor data, such as IP addresses and access logs.
-      The types of data processed, use of cookies or analytics,
-      and applicable retention arrangements are currently
-      being verified.
-    </p>
+<p>
+  The TESSA website does not use its own cookies,
+  analytics, advertising tools or visitor-tracking
+  technologies.
+</p>
 
-    <p>
-      Tampere University Foundation sr is the data controller
-      for website visitor data collected on its behalf.
-    </p>
+<p>
+  GitHub Pages records and stores visitors' IP addresses
+  for security purposes. GitHub may also process technical
+  information in accordance with its privacy practices.
+</p>
+
+<p>
+  Further information about GitHub's processing of
+  personal data is available in the{" "}
+  <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
+    GitHub Privacy Statement
+  </a>.
+</p>
+
+<p>
+  Tampere University Foundation sr is the data controller
+  for website visitor data collected on its behalf.
+</p>
 
     <h2>3. Purpose and legal basis of processing</h2>
 
@@ -183,12 +219,14 @@ function Privacy() {
     </p>
 
     <p>
-      Support correspondence is processed through Tampere
-      University's email systems. Authorized access,
-      retention periods and deletion arrangements will
-      be specified in accordance with the University's
-      applicable procedures.
-    </p>
+  Support correspondence is processed through Tampere
+  University's email systems and retained for as long
+  as necessary to respond to enquiries, provide follow-up
+  support and resolve related issues. Retention and
+  deletion are governed by Tampere University's
+  applicable records-management and data protection
+  requirements.
+</p>
 
     <p>
       Website hosting may involve the processing of
