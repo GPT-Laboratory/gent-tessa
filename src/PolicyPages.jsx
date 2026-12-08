@@ -60,10 +60,20 @@ function Privacy() {
 
 <p>
   The initial public release of the TESSA ChatGPT Plugin
-  does not transmit user identifiers or conversation content
-  to GPT-Lab or external services through its own integrations.
-  No external API, n8n workflow or Model Context Protocol
-  (MCP) integration is enabled in this release.
+  does not transmit user identifiers or conversation
+  content to GPT-Lab or external services through its
+  own integrations. No external API, n8n workflow or
+  Model Context Protocol (MCP) integration is enabled
+  in this release.
+</p>
+
+<p>
+  Future releases are planned to include n8n and MCP
+  integrations to support access to human-reviewed
+  and approved regulatory updates. Before these
+  integrations are enabled, the associated data
+  processing arrangements will be assessed and this
+  Privacy Policy will be updated as necessary.
 </p>
 
 <p>
