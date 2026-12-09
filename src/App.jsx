@@ -127,16 +127,62 @@ export default function App() {
         </div>
         <div className="launch-grid">
           <article className="launch-card">
-            <span className="launch-index">01</span>
-            <h3>ChatGPT</h3>
-            <p>Use the current TESSA Custom GPT. The Plugin version is in development.</p>
-            <a className="button button-primary chatgpt-current" href={tessaUrl} target="_blank" rel="noreferrer">
-              Open TESSA in ChatGPT <ArrowIcon />
-            </a>
-            <button className="button button-secondary plugin-coming-soon" type="button" disabled>
-              Plugin version coming soon
-            </button>
-          </article>
+  <span className="launch-index">01</span>
+  <h3>ChatGPT</h3>
+
+  <p>
+    Use TESSA directly within ChatGPT as a plugin. Choose your
+    access option below.
+  </p>
+
+  <div style={{ marginTop: "auto" }}>
+    <h4 style={{ fontSize: "14px", marginBottom: "8px" }}>
+      Tampere University workspace
+    </h4>
+
+    <a
+      className="button button-primary chatgpt-current"
+      href="https://chatgpt.com/plugins/plugin_feaafe05b66c8191896b4fc1a4a8f2f5"
+      target="_blank"
+      rel="noreferrer"
+    >
+      Open TESSA in ChatGPT <ArrowIcon />
+    </a>
+
+    <h4 style={{ fontSize: "14px", marginTop: "18px", marginBottom: "8px" }}>
+      External users
+    </h4>
+
+    <a
+      className="button button-primary"
+      href="/downloads/TESSA_v0.1.3_corrected.zip"
+      download
+    >
+      Download TESSA (ZIP) <ArrowIcon />
+    </a>
+
+    <p style={{ marginTop: "10px", fontSize: "12px" }}>
+      <a
+        href="/downloads/TESSA_ChatGPT_installation_guide_for_SMEs.pdf"
+        target="_blank"
+        rel="noreferrer"
+        style={{
+          color: "#008080",
+          textDecoration: "underline",
+          fontWeight: 600
+        }}
+      >
+        Read the installation guide (PDF)
+      </a>
+    </p>
+
+    <p style={{ fontSize: "11px", marginTop: "8px" }}>
+      Tested on ChatGPT Free. Availability may depend
+      on account settings and permissions.
+    </p>
+  </div>
+</article>
+          
           <article className="launch-card">
             <span className="launch-index">02</span>
             <h3>Microsoft Copilot</h3>
@@ -144,6 +190,7 @@ export default function App() {
             <a className="button button-primary" href="https://m365.cloud.microsoft/chat/agent/T_37a08ea3-5900-aa87-1d44-cfc7fc5261ba.8cddaab9-1333-4638-ac76-6fdb2c90491e.gpt.862545e3-918f-485a-8590-0dfcdb519839" target="_blank" rel="noreferrer">Open TESSA in Copilot <ArrowIcon /></a>
             <a className="download-link" href="/downloads/TESSA_Copilot_Quick_Access_Guide.pdf" target="_blank" rel="noreferrer">Download the Copilot quick access guide (PDF)</a>
           </article>
+          
           <article className="launch-card">
             <span className="launch-index">03</span>
             <h3>TESSA Local</h3>
